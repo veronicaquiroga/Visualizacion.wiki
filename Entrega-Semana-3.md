@@ -10,3 +10,6 @@ A continuación se muestra la descripción de las variables finales del modelo:
 
 3. El procedimiento para actualizar la base de datos en el tablero en cuestión es sencillo, puesto que las variables nuevas se encuentran modeladas dentro del Google Data Studio, estas variables tomarán los nuevos valores y se actualizarán al momento de cargar los nuevos datos. 
 Teniendo en cuenta que las variables nuevas; Salario en COP y Compensaciones en COP, se basan en la TRM del día de realización del informe, estos valores deberían ser actualizados a la fecha en la que se desee realizar el análisis con los nuevos datos. 
+
+En el siguiente link puede interactuar con el tablero propuesto:
+[https://datastudio.google.com/reporting/40bd9e28-fa0b-4ae7-8af0-06e7c93c1d77](Tablero)
